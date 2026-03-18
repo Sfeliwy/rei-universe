@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OC Description of Rei Hamato</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Georgia, "Times New Roman", serif;
+            background: linear-gradient(to bottom, #98856c, #6e5e4d);
+            color: #2e1f17;
+            text-align: center;
+        }
+
+        .page {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: #d8c3a5;
+            border: 3px solid #6a4b3a;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+            padding: 30px;
+        }
+
+        header {
+            padding: 20px 10px 10px 10px;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+            font-size: 42px;
+            color: #4c2d21;
+            text-shadow: 1px 1px 0 #f3dce4;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            color: #6b3b53;
+            margin-bottom: 25px;
+            font-style: italic;
+        }
+
+        .main-button {
+            background-color: #b14f7a;
+            color: white;
+            border: none;
+            border-radius: 30px;
+            padding: 14px 30px;
+            font-size: 17px;
+            cursor: pointer;
+            margin-bottom: 25px;
+            font-family: inherit;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .main-button:hover {
+            background-color: #943d65;
+        }
+
+        .menu {
+            display: none;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 20px 0 30px 0;
+        }
+
+        .menu button {
+            background-color: #7a4b39;
+            color: #fdf4f7;
+            border: 2px solid #c97a9c;
+            border-radius: 18px;
+            padding: 12px 18px;
+            font-size: 15px;
+            cursor: pointer;
+            font-family: inherit;
+        }
+
+        .menu button:hover {
+            background-color: #8d5a46;
+        }
+
+        .content-box {
+            background: #efe1cf;
+            border: 2px dashed #8c6550;
+            border-radius: 20px;
+            padding: 30px;
+            min-height: 260px;
+            text-align: left;
+            box-shadow: inset 0 0 15px rgba(90, 60, 40, 0.08);
+        }
+
+        .content-box h2 {
+            margin-top: 0;
+            color: #8c2f5f;
+            text-align: center;
+        }
+
+        .content-box p,
+        .content-box li {
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        .section-note {
+            margin-top: 20px;
+            padding: 12px;
+            background-color: #f5d7e2;
+            border-left: 5px solid #b14f7a;
+            border-radius: 10px;
+            font-size: 15px;
+        }
+
+        ul {
+            padding-left: 22px;
+        }
+
+        .outfit-card {
+            background: #f6ebdf;
+            border: 1px solid #9a755f;
+            border-radius: 14px;
+            padding: 14px;
+            margin: 12px 0;
+        }
+
+        .fanfic-box {
+            background: #f8efe6;
+            border: 1px solid #b78a74;
+            border-radius: 14px;
+            padding: 16px;
+            margin-top: 14px;
+        }
+
+        footer {
+            margin-top: 25px;
+            font-size: 14px;
+            color: #5b4033;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <header>
+            <h1>OC Description of Rei Hamato</h1>
+            <p class="subtitle">Welcome to Rei's world ✦</p>
+            <button class="main-button" onclick="openSite()">Explore</button>
+        </header>
+
+        <div class="menu" id="menu">
+            <button onclick="showHome()">Home</button>
+            <button onclick="showCharacter()">Character</button>
+            <button onclick="showOutfits()">Outfits</button>
+            <button onclick="showRelationships()">Relationships</button>
+            <button onclick="showFanfics()">Fanfics</button>
+        </div>
+
+        <div class="content-box" id="content">
+            <h2>Start Page</h2>
+            <p>Press <strong>Explore</strong> to open Rei's archive. From there, you can read about her character, browse her outfits, explore her relationships, and collect fanfic moments.</p>
+            <div class="section-note">
+                This page is designed like an old letter or scrapbook archive with soft pink accents, so you can slowly turn it into a full OC wiki.
+            </div>
+        </div>
+
+        <footer>
+            A growing archive for Rei Hamato ♡
+        </footer>
+    </div>
+
+    <script>
+        function openSite() {
+            document.getElementById("menu").style.display = "flex";
+            showHome();
+        }
+
+        function showHome() {
+            document.getElementById("content").innerHTML = `
+                <h2>Welcome</h2>
+                <p>This archive is a collection of Rei Hamato's world. You can explore her character, view different outfit concepts, read about her emotional bonds, and store fanfic scenes and story fragments here.</p>
+                <p>It is meant to feel personal, a little nostalgic, and full of details that make Rei feel real.</p>
+                <div class="section-note">
+                    Later, i will edit Some fanart and fanfits to this site.
+                </div>
+            `;
+        }
+
+        function showCharacter() {
+            document.getElementById("content").innerHTML = `
+                <h2>Character</h2>
+                <p>Rei is a 16-year-old girl who grew up alongside the turtles and sees them as her family. She is intelligent, determined, and especially skilled at analyzing complex code, even when it pushes her to her limits.</p>
+                <p>Despite her strength, she struggles with self-doubt and often feels like she is not good enough. Rei values trust and freedom, which makes controlling behavior, especially from Raph, deeply hurtful to her.</p>
+                <p>She finds comfort and safety mainly with Leo and Donnie, who respect her boundaries and make her feel seen. Even in difficult moments, Rei keeps trying to hold on to herself and protect the parts of her that still believe in warmth, trust, and connection.</p>
+                <div class="section-note">
+                    More information will follow.
+                </div>
+            `;
+        }
+
+        function showOutfits() {
+            document.getElementById("content").innerHTML = `
+                <h2>Outfits</h2>
+
+                <div class="outfit-card">
+                    <h3>Everyday</h3>
+                    <p>This section can hold Rei's casual daily looks, comfortable clothes, relaxed streetwear, and pieces that reflect her softer side.</p>
+                </div>
+
+                <div class="outfit-card">
+                    <h3>Ninja</h3>
+                    <p>This area is for her combat or mission outfit, practical details, darker tones, and elements that connect her visually to the Hamato world.</p>
+                </div>
+
+                <div class="outfit-card">
+                    <h3>Spicy</h3>
+                    <p>This category can be used for bolder, more confident looks, outfits with sharper energy, or designs that show a different side of Rei's self-expression.</p>
+                </div>
+
+                <div class="section-note">
+                    Later, you can look at her whole gatarobe.
+                </div>
+            `;
+        }
+
+        function showRelationships() {
+            document.getElementById("content").innerHTML = `
+                <h2>Interpersonal Relationships</h2>
+                <ul>
+                    <li><strong>Leo:</strong> Rei feels especially safe with Leo. He respects her space and often gives her the calm support she needs.</li>
+                    <li><strong>Donnie:</strong> Donnie connects with Rei through intelligence, patience, and understanding. Around him, she feels taken seriously.</li>
+                    <li><strong>Raph:</strong> Rei's connection with Raph is painful and complicated. His controlling behavior often crosses emotional boundaries and leaves her feeling trapped or hurt.</li>
+                    <li><strong>Mikey:</strong> Mikey can bring warmth and lightness into heavy situations, even when everything else feels tense.</li>
+                    <li><strong>Splinter / Family:</strong> Rei sees the turtles as her family, which makes every bond more intense, more meaningful, and sometimes more painful.</li>
+                </ul>
+
+                <div class="section-note">
+                    This section will be filled with more informations later aswell.
+                </div>
+            `;
+        }
+
+        function showFanfics() {
+            document.getElementById("content").innerHTML = `
+                <h2>Fanfics</h2>
+
+                <div class="fanfic-box">
+                    <h3>Scene Archive 1</h3>
+                    <p>Add one of your real fanfic excerpts here. This box is meant for actual written scenes, emotional dialogue, or chapter fragments.</p>
+                </div>
+
+                <div class="fanfic-box">
+                    <h3>Scene Archive 2</h3>
+                    <p>You can place another section of a fic here, for example a quiet Leo and Rei moment, a confrontation with Raph, or an emotionally heavy family scene.</p>
+                </div>
+
+                <div class="fanfic-box">
+                    <h3>Scene Archive 3</h3>
+                    <p>This can later become a full mini-library with chapter titles, summaries, or complete text passages.</p>
+                </div>
+
+                <div class="section-note">
+                     Fanfics will follow.
+                </div>
+            `;
+        }
+    </script>
+</body>
+</html>
